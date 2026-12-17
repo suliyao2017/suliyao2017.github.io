@@ -49,8 +49,7 @@ latest_posts:
 <p><strong>Visiting Scholar | Southern University of Science and Technology</strong>
     2024.5-2025.8 | Advisor:  Dr. Lingling Ye</p>
     
-<br><br>
-
+<br>
 
 <p>Outside research, I enjoy singing. You can find some of my covers on my <a href='https://www.youtube.com/Singsyao'>YouTube channel</a>.</p>
     
