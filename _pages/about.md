@@ -51,16 +51,6 @@ latest_posts:
     
 <br><br>
 
-## <strong>As a </strong>
-<p><strong>Postdoc | Geology Lab of ENS, Paris</strong>  
-    2025.10-present | Advisor: Dr. Harsha Bhat and Dr.Hideo Aochi</p>
-<p><strong>Postdoc | Chinese University of Hong Kong</strong>  
-    2022.7-2025.10 | Advisor: Dr. Hongfeng Yang</p>
-<p><strong>Visiting Scholar | Southern University of Science and Technology</strong>
-    2024.5-2025.8 | Advisor:  Dr. Lingling Ye</p>
-    
-<br><br>
-
 
 <p>Outside research, I enjoy singing. You can find some of my covers on my <a href='https://www.youtube.com/@你的频道名'>YouTube channel</a>.</p>
     
